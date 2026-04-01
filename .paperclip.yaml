@@ -1,0 +1,36 @@
+schema: paperclip/v1
+agents:
+  project-manager:
+    adapter:
+      type: claude_local
+  gray-market-specialist:
+    adapter:
+      type: claude_local
+  regulated-igaming-analyst:
+    adapter:
+      type: claude_local
+  legal-compliance-analyst:
+    adapter:
+      type: claude_local
+  data-engineer:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        GH_TOKEN:
+          kind: secret
+          requirement: optional
+  osint-research-analyst:
+    adapter:
+      type: claude_local
+  content-editor:
+    adapter:
+      type: claude_local
+  fullstack-web-developer:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        GH_TOKEN:
+          kind: secret
+          requirement: optional
